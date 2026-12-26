@@ -7,8 +7,8 @@
         "openshock.desktop.modules.macroplastics": {
             "name": "Macroplastics Shocker",
             "description": "Relay Openshock messages to BLE NUS for Macroplastics shockers",
-            "sourceUrl": "https://github.com/OpenShock/Desktop-Modules/tree/master/ForzaShock",
-            "iconUrl": "https://download.openshock.org/desktop_modules/ForzaShock/Icon.svg",
+            "sourceUrl": "https://github.com/Zipra1/smolshock-sw/",
+            "iconUrl": "https://raw.githubusercontent.com/Zipra1/smolshock-sw/35ea3c795204f370448e9a3c9ae92d2a68918ce1b63de3c4b40d97cf1a225928/Icon.svg",
             "versions": {
                 "1.0.0": {
                     "url": "https://download.openshock.org/desktop_modules/ForzaShock/openshock.desktop.modules.forzashock_1.0.0.zip",
