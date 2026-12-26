@@ -1,0 +1,23 @@
+{
+    "name": "Macroplastics Development Modules",
+    "id": "macroplastics-estim",
+    "author": "Macroplastics",
+    "homepage": "https://macroplastics.ca",
+    "modules": {
+        "openshock.desktop.modules.macroplastics": {
+            "name": "Macroplastics Shocker",
+            "description": "Relay Openshock messages to BLE NUS for Macroplastics shockers",
+            "sourceUrl": "https://github.com/OpenShock/Desktop-Modules/tree/master/ForzaShock",
+            "iconUrl": "https://download.openshock.org/desktop_modules/ForzaShock/Icon.svg",
+            "versions": {
+                "1.0.0": {
+                    "url": "https://download.openshock.org/desktop_modules/ForzaShock/openshock.desktop.modules.forzashock_1.0.0.zip",
+                    "sha256Hash": "94B1B7B6CAC98EF86B686E3EEA0CC66E5F2204180D8A430B28C75BEB313917E1",
+                    "changelogUrl": "https://github.com/OpenShock/Desktop-Modules/releases/tag/forzashock%2F1.0.0",
+                    "releaseUrl": "https://github.com/OpenShock/Desktop-Modules/releases/tag/forzashock%2F1.0.0"
+                }
+            }
+        }
+    }
+}
+
